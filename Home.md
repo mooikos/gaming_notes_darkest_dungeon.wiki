@@ -1,4 +1,4 @@
 # Darkest Dungeon
 
-[Curios](Curios)
-[Traits](Traits)
+- [Curios](Curios)
+- [Traits](Traits)
