@@ -24,7 +24,7 @@ initial version
 - 2 Antivenom
 - 2 Bandages
 - 2 Holy Water
-- Medicinal Herbs
+- 1 Medicinal Herbs
 - 1 Skeleton Key
 
 ## Ruins
