@@ -19,6 +19,14 @@ initial version
 - 2 Medicinal Herbs
 - 1 Shovel
 
+## Farmstead
+
+- 2 Antivenom
+- 2 Bandages
+- 2 Holy Water
+- Medicinal Herbs
+- 1 Skeleton Key
+
 ## Ruins
 
 - 4 Holy Water
