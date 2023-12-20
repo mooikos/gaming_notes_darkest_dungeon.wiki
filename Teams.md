@@ -1,5 +1,9 @@
 # Teams
 
+source [parties](https://darkestdungeon.fandom.com/wiki/Party_Combos)
+
+## interesting parties
+
 Inferno Paradise
 - hellion
 - crusader
