@@ -1,0 +1,16 @@
+# frozen_string_literal: true
+
+source 'https://rubygems.org'
+
+# debugger
+gem 'pry-byebug', '~> 3.10'
+
+# codestyle
+gem 'rubocop', '~> 1.50'
+gem 'rubocop-rake', '~> 0.6'
+
+# browser automation
+gem 'webdrivers', '~> 5.0', require: false
+
+# rest client
+gem 'rest-client', '~> 2.1'
